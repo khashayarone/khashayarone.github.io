@@ -1,43 +1,43 @@
 [
   {
     "source": "v2ray_official",
-    "configs": 448,
-    "trust": 42937
+    "configs": 474,
+    "trust": 42615
   },
   {
     "source": "outline_vpn",
-    "configs": 141,
-    "trust": 12981
+    "configs": 150,
+    "trust": 13070
   },
   {
     "source": "v2rayconfigs",
     "configs": 120,
-    "trust": 11944
+    "trust": 11925
   },
   {
-    "source": "v2ray_configs_pool",
-    "configs": 42,
-    "trust": 4120
+    "source": "proxiteiegram",
+    "configs": 50,
+    "trust": 4000
   },
   {
     "source": "v2raycollector",
-    "configs": 49,
-    "trust": 4110
+    "configs": 48,
+    "trust": 3926
+  },
+  {
+    "source": "v2ray_configs_pool",
+    "configs": 41,
+    "trust": 3920
   },
   {
     "source": "FilterShekanChannel",
-    "configs": 35,
-    "trust": 3482
-  },
-  {
-    "source": "irproxy",
-    "configs": 39,
-    "trust": 3328
+    "configs": 33,
+    "trust": 3300
   },
   {
     "source": "vpnbaz",
     "configs": 18,
-    "trust": 1716
+    "trust": 1522
   },
   {
     "source": "v2ray3",
@@ -47,22 +47,22 @@
   {
     "source": "proxystore11",
     "configs": 10,
-    "trust": 960
+    "trust": 950
   },
   {
     "source": "v2ray_team",
     "configs": 7,
-    "trust": 700
+    "trust": 690
   },
   {
     "source": "V2RayRootFree",
     "configs": 7,
-    "trust": 700
+    "trust": 680
   },
   {
     "source": "v2rayvpnchannel",
-    "configs": 6,
-    "trust": 546
+    "configs": 8,
+    "trust": 650
   },
   {
     "source": "v2rayng_channel",
@@ -72,6 +72,6 @@
   {
     "source": "proxy_qavi",
     "configs": 3,
-    "trust": 264
+    "trust": 257
   }
 ]
