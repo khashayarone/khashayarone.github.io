@@ -1,11 +1,11 @@
 {
   "channels_checked": 200,
   "channels_failed": 0,
-  "total_messages_scraped": 977,
+  "total_messages_scraped": 1008,
   "proxies_new": 0,
   "proxies_duplicate": 0,
-  "proxies_alive": 961,
-  "proxies_dead": 355,
-  "total_configs": 921,
-  "generated_at": "2026-12-26T14:06:17Z"
+  "proxies_alive": 943,
+  "proxies_dead": 332,
+  "total_configs": 898,
+  "generated_at": "2026-12-26T18:51:36Z"
 }
